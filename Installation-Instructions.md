@@ -10,4 +10,4 @@ ensure radialmenu
 ensure PD5M</code></pre>
 
 * Open PD5M/Radialmenu/ directory. Move the files config.lua and radialmenu.lua to the radialmenu/ resource (replace the existing files)
-* Open PD%M/Radialmenu/html directory. Move the file menu.html to the radialmenu/html/ resource (replace the existing file)
+* Open PD5M/Radialmenu/html directory. Move the file menu.html to the radialmenu/html/ resource (replace the existing file)
