@@ -7,5 +7,4 @@
 
 <pre><code>ensure pd5m</code></pre>
 
-6. Open PD5M/Radialmenu/ directory. Move the files config.lua and radialmenu.lua to the radialmenu/ resource (replace the existing files)
-1. Open PD5M/Radialmenu/html directory. Move the file menu.html to the radialmenu/html/ resource (replace the existing file)
+7. Start your server and enjoy
