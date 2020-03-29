@@ -7,4 +7,4 @@
 
 <pre><code>ensure pd5m</code></pre>
 
-7. Start your server and enjoy
+6. Start your server and enjoy
