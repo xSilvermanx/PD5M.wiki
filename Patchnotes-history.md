@@ -1,7 +1,9 @@
 ## v0.1.3 The Console Peasant Update
 
 * Added controller support for radialmenu and warmenu
-* fixed a bug in radialmenu that could mess up the controls of other 
+* Integrated Warmenu and Radialmenu into PD5M
+* Finished ESX- and vRP-permissions. Every menu should be permission-guarded now
+* Fixed a bug in radialmenu that could mess up the controls of other 
 menus
 * Completely rewrote armories and garages
 * Added large config sections so you can customize most aspects of 
@@ -10,12 +12,13 @@ armories and garages
 * Changed the help-function to also display controller-buttons
 * Fixed a bug that made it impossible to pull over cars with trailers
 
+
 ## v0.1.2 Yet another Config Update
 
 * Config files were expanded yet again. Features great customability for stations and is now a lot cleaner than before.
 * vRP-integration thanks to ChieF TroN. To activate it uncomment the files in __resource.lua.
 * Bugfix: Improved performance by not performing a large amount of distance-checks in while-loops with Wait(0).
-* Bugfix: Coroners and Towtrucks should now more reliably drive away from stations. Please report issues about it stating * the exact location that caused the bug.
+* Bugfix: Coroners and Towtrucks should now more reliably drive away from stations. Please report issues about it stating  the exact location that caused the bug.
 
 ## v0.1.1.1
 
