@@ -1,3 +1,15 @@
+## v0.1.3 The Console Peasant Update
+
+* Added controller support for radialmenu and warmenu
+* fixed a bug in radialmenu that could mess up the controls of other 
+menus
+* Completely rewrote armories and garages
+* Added large config sections so you can customize most aspects of 
+armories and garages
+* Changed the crosshair-function not to use the SniperScope but a sprite
+* Changed the help-function to also display controller-buttons
+* Fixed a bug that made it impossible to pull over cars with trailers
+
 ## v0.1.2 Yet another Config Update
 
 * Config files were expanded yet again. Features great customability for stations and is now a lot cleaner than before.
