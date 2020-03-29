@@ -1,3 +1,8 @@
+## v0.1.3.1
+
+* Fixed a bug related to multicharacter-scripts in ESX / vRP that caused a crash of radialmenu.
+
+
 ## v0.1.3 The Console Peasant Update
 
 * Added controller support for radialmenu and warmenu
