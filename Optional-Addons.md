@@ -1,4 +1,4 @@
-The addons listed below can be used to enhance your playing experience. They are fully supported by PD5M. If you want to use them, simply install them as per their installation instructions. Afterwards open PD5M/Config/config_cl.lua and set the respective bool at the top of the file to true.
+The addons listed below can be used to enhance your playing experience. They are fully supported by PD5M. If you want to use them, simply install them as per their installation instructions. Afterwards open `PD5M/Config/config_cl.lua` and set the respective bool at the top of the file to true.
 
 * [ELS](https://forum.cfx.re/t/release-els-fivem-server-sync-lights-sirens-custom-patterns/64048) by MrDaGree
 * [VisualSettings](https://forum.cfx.re/t/release-serverside-visualsettings/201448) by Jarrrk
