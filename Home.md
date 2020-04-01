@@ -6,7 +6,7 @@ Please read carefully the articles if there is a question left. Be free to ask m
 
 Nice to see you on this page. Here I will try to explain what PD5M is and how to use it to have more fun on FiveM Server.
 
-PD5M is a resource to extend the FiveM experience in a new way. The focus on this resource is on a PvE (Player versus Entity) experience where you can interact with every pedestrian and every car in the GTA world.
+PD5M is a resource for FiveM aiming to provide a functional police-multiplayer to the game. Inspired by LSPDFR and PIS you can take on the role of an officer of the Police Departments to protect and to serve the citizens of San Andreas. The focus on this resource is on a PvE (Player versus Entity) experience where you are able to interact with every pedestrian and every car in the world.
 
 You can talk to the pedestrian/car owner, ask them for their license and make some tests e.g alcoholometer.
 
