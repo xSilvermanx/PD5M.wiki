@@ -16,7 +16,7 @@ After finishing the creation, you need to save your appearance in the menu ('**S
 If you want to set any Character as default, you can go into your Character in the menu and use the '**Set As Default Character**' function.
 
 To respawn with this Character after leaving the server or dying, you need to activate the options in the '**Misc Settings**'
-'**Respawn As Default MP Character**' and '**Restore Player Apperance**'.
+'**Respawn As Default MP Character**' and '**Restore Player Apperance**'. Don't forget to save your settings on the bottom of the menu.
 
 After that you can close the menu and use you Character. Everybode else on the Server will see your created Character.
 
