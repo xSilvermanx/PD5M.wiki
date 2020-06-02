@@ -1,3 +1,9 @@
+## v0.2.2.1 Usability update
+
+*Fixed a bug where the permission system for ESX and vRP didn't work at all.
+*Fixed medic stations not being loaded properly.
+
+
 ## v0.2
 
 * Added a system that provides work for officers while on-duty
