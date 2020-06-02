@@ -1,6 +1,6 @@
 # Welcome to the PD5M wiki!
 
-Please read carefully the articles if there is a question left. Be free to ask me over the FiveM Forum or join the PD5M Discord (over this link: https://discord.gg/3DNTHeT).
+Please read carefully the articles. If there is a question left feel free to ask me over the FiveM Forum or join the PD5M Discord (over this link: https://discord.gg/3DNTHeT).
 
 ## Introduction
 
@@ -10,7 +10,7 @@ PD5M is a resource for FiveM aiming to provide a functional police-multiplayer t
 
 You can talk to the pedestrian/car owner, ask them for their license and make some tests e.g alcoholometer.
 
-In the given interaction menu, you also can search pedestrians and cuff them if you want to arrest them for any reason.
+In the given interaction menu, you also can frisk pedestrians and cuff them if you want to arrest them for any reason.
 
 On road you are able to stop cars and do a traffic stop.
 
