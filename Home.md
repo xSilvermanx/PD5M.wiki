@@ -1,6 +1,10 @@
 # Welcome to the PD5M wiki!
 
+![PD5M Banner](https://api.drblackerror.de/pd5mbanner.png)
+
 Please read carefully the articles. If there is a question left feel free to ask me over the FiveM Forum or join the PD5M Discord (over this link: https://discord.gg/3DNTHeT).
+
+Please be aware! The wiki isn't complete yet. It need a lot of updates. If there is any question which is not mentioned here feel free to ask in the PD5M Discord Channel 'help-line'. There you will get professional help from the Dev's and Admin's.
 
 ## Introduction
 
